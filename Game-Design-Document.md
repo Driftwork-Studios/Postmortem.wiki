@@ -28,7 +28,13 @@
 # Game Art Direction
 ## Stylistic Choices
 ## Art Limitations
-## Regions
+## Inspirations
+
+---
+# Environments
+## Specific Locations
+## Interiors
+
 
 ---
 
