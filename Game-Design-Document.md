@@ -19,6 +19,8 @@ PC
 ## Primary Loop
 ## Secondary Concept(s)
 ## Weapon & Combat
+In Post Mortem, gunplay starts off intentionally clunky to reflect the player’s inexperience. As the player uses firearms more frequently, their character becomes more proficient, which improves stats like accuracy, reload speed, and handling over time. This progression mirrors the player’s growing familiarity with the mechanics, making combat feel more intuitive and rewarding as the game goes on.
+
 ## Player Skills / Abilities
 ## Enemy Behavior
 ## Items
