@@ -1,5 +1,6 @@
 # Game Analysis
 ## High Concept Statement
+Project Postmortem is a hardcore first-person zombie survival horror game that emphasizes realism, tension, and immersion. Players manage survival systems like hunger, thirst, exhaustion, and noise while facing, headshot-only zombies, where one bite means instant death. With detailed mechanics like physical bandaging, realistic inventory management, and in-depth gun handling, the game challenges players to endure as long as possible in a hostile, decaying world.
 ## Genre
 ## Platforms
 ## Target Audience
