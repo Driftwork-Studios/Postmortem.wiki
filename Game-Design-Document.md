@@ -6,6 +6,7 @@ Survival horror
 ## Platforms
 PC
 ## Target Audience
+Rated M(?)
 
 ---
 
