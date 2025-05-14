@@ -20,7 +20,7 @@ Never meet NPCs - lonelness only exists because you know what you are missing
 Standard Zombies -
 Horde - dynamic, disperse over time
 
-Wild Animals (Duck
+Wild Animals (Duck/Geese, Vultures, Bats, Bear, Deer, Rabbits, Mountain Lions) find carcas that have been attacked by zombies
 ---
 
 # Gameplay Mechanics
