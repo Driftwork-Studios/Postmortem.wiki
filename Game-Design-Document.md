@@ -10,9 +10,17 @@ Rated M(?)
 
 ---
 # Game Person(s)
+Long distance communication, such as radios (morse code), smoke
+Can only communicate from specific locations
+Needs power / batteries
+Never meet NPCs - lonelness only exists because you know what you are missing
+
 ## Playable Character
 ## Enemies and Enemy Types
+Standard Zombies -
+Horde - 
 
+Wild Animals (Duck
 ---
 
 # Gameplay Mechanics
