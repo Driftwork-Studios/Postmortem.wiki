@@ -18,7 +18,7 @@ Never meet NPCs - lonelness only exists because you know what you are missing
 ## Playable Character
 ## Enemies and Enemy Types
 Standard Zombies -
-Horde - 
+Horde - dynamic, disperse over time
 
 Wild Animals (Duck
 ---
