@@ -9,7 +9,6 @@ PC
 Rated M(?)
 
 ---
-
 # Game Person(s)
 ## Playable Character
 ## Enemies and Enemy Types
@@ -27,8 +26,8 @@ In Postmortem, gunplay starts off intentionally clunky to reflect the player’s
 ## Items
 
 --- 
-
 # Control Scheme
+
 ---
 
 # Game Art Direction
@@ -43,7 +42,6 @@ In Postmortem, gunplay starts off intentionally clunky to reflect the player’s
 
 
 ---
-
 # UI / UX Visual Design & Functionality
 ## Immediate Player Interface (HUD)
 ## Interactable Interfaces
