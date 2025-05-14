@@ -16,22 +16,29 @@ Needs power / batteries
 Never meet NPCs - lonelness only exists because you know what you are missing
 
 ## Playable Character
-## Enemies and Enemy Types
-Standard Zombies -
-Horde - dynamic, disperse over time
+## Zombies & Zombie Types
 
-Wild Animals (Duck/Geese, Vultures, Bats, Bear, Deer, Rabbits, Mountain Lions) find carcas that have been attacked by zombies
+
 ---
 
 # Gameplay Mechanics
 ## Primary Loop
+
 ## Secondary Concept(s)
+
 ## Weapon & Combat
 In Postmortem, gunplay starts off intentionally clunky to reflect the player’s inexperience. As the player uses firearms more frequently, their character becomes more proficient, which improves stats like accuracy, reload speed, and handling over time. This progression mirrors the player’s growing familiarity with the mechanics, making combat feel more intuitive and rewarding as the game goes on.
 
+
 ## Player Skills / Abilities
-## Enemy Behavior
+
+## Zombie Behavior
+### Hordes
+Hordes are dynamic and can disperse over time.
+> Inspiration: Days Gone
+
 ## Items
+
 
 --- 
 # Control Scheme
@@ -44,10 +51,17 @@ In Postmortem, gunplay starts off intentionally clunky to reflect the player’s
 ## Inspirations
 
 ---
-# Environments
+# Environmental & Miscellaneous
 ## Specific Locations
 ## Interiors
-
+## Wild Animals
+> Duck/Geese
+> Vultures
+> Bats
+> Bear
+> Deer
+> Rabbits
+> Mountain Lions
 
 ---
 # UI / UX Visual Design & Functionality
