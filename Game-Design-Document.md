@@ -10,10 +10,8 @@ Rated M(?)
 
 ---
 # Game Person(s)
-Long distance communication, such as radios (morse code), smoke
-Can only communicate from specific locations
-Needs power / batteries
-Never meet NPCs - lonelness only exists because you know what you are missing
+
+Non-playable characters rarely (if not at all) make an appearance in the game. Isolationist gameplay similar to Firewatch / Project Zomboid 
 
 ## Playable Character
 ## Zombies & Zombie Types
@@ -23,6 +21,7 @@ Never meet NPCs - lonelness only exists because you know what you are missing
 
 # Gameplay Mechanics
 ## Primary Loop
+Extraction Zombie Game
 
 ## Secondary Concept(s)
 
@@ -39,6 +38,12 @@ Hordes are dynamic and can disperse over time.
 
 ## Items
 
+---
+# Multiplayer
+## Communication
+Local Voice Chat
+
+
 
 --- 
 # Control Scheme
@@ -49,6 +54,8 @@ Hordes are dynamic and can disperse over time.
 ## Stylistic Choices
 ## Art Limitations
 ## Inspirations
+- Firewatch
+- The Long Dark
 
 ---
 # Environmental & Miscellaneous
