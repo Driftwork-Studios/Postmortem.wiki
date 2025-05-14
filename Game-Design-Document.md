@@ -55,13 +55,7 @@ Hordes are dynamic and can disperse over time.
 ## Specific Locations
 ## Interiors
 ## Wild Animals
-> Duck/Geese
-> Vultures
-> Bats
-> Bear
-> Deer
-> Rabbits
-> Mountain Lions
+> Duck/Geese, Vultures, Bats, Bear, Deer, Rabbits, Mountain Lions
 
 ---
 # UI / UX Visual Design & Functionality
