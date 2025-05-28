@@ -37,6 +37,7 @@ Victims begin to go mad before they turn and retain a slim bit of their consciou
 The story of the world is told through the world and items as this is POST outbreak, when basic infrastructure and pillars of society have collapsed.
 
 You play as an adult non-descript survivor. They can craft, reload weapons, manage inventories, shoot, and do things that otherwise any other survivor can do. Their look should be generally disheveled and build should be lean.
+
 ---
 
 # Gameplay Mechanics
